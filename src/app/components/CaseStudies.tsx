@@ -93,7 +93,7 @@ const CaseStudies = () => {
         </div>
         <div className="flex items-start gap-2 justify-end mb-16">
           <div className="mt-1.5">
-            <Image src="/images/vect1.png" alt="Vector 1" width={24} height={24} />
+            <Image src="/images/vect1.png" alt="Vector 1" width={64} height={43} />
           </div>
           <div className="flex flex-col gap-2">
             <div className="text-lg font-mone font-bold italic text-[#B4C8D2] leading-[151%] uppercase">
